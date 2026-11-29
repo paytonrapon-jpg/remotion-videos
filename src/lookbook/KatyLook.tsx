@@ -22,7 +22,9 @@ export type KatyLookProps = {
   duration: number;
   hook: { text: string; from: number; to: number };
   pieces: { photo: string; at: number }[];
-  reveal: { photo: string; at: number };
+  /** "column" : pièces en colonne à gauche + mannequin à droite ; "grid" : grandes cartes en grille (ex. une robe en plusieurs couleurs) */
+  piecesLayout?: "column" | "grid";
+  reveal?: { photo: string; at: number };
   /** gros mot-clé affiché sur l'avatar, comme « SNEAKERS » */
   captions: { text: string; from: number; to: number }[];
 };
@@ -37,24 +39,40 @@ const CARD = 280;
 const CARD_GAP = 22;
 const cardY = (i: number, n: number) => (SPLIT - (n * CARD + (n - 1) * CARD_GAP)) / 2 + i * (CARD + CARD_GAP);
 
-const PieceCard: React.FC<{ photo: string; at: number; i: number; n: number }> = ({ photo, at, i, n }) => {
+// Grille : 3 cartes en haut, le reste centré en dessous.
+const gridBox = (i: number, n: number) => {
+  const perRow = Math.ceil(n / 2);
+  const gap = 24;
+  const w = (1080 - 80 - (perRow - 1) * gap) / perRow;
+  const h = (SPLIT - 70 - gap) / 2;
+  const row = i < perRow ? 0 : 1;
+  const inRow = row === 0 ? perRow : n - perRow;
+  const col = row === 0 ? i : i - perRow;
+  const rowW = inRow * w + (inRow - 1) * gap;
+  return { x: (1080 - rowW) / 2 + col * (w + gap), y: 35 + row * (h + gap), w, h };
+};
+
+const PieceCard: React.FC<{ photo: string; at: number; i: number; n: number; grid: boolean }> = ({ photo, at, i, n, grid }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const p = spring({ frame: frame - f(at), fps, config: { damping: 12, mass: 0.8 } });
+  const box = grid ? gridBox(i, n) : { x: 40, y: cardY(i, n), w: CARD, h: CARD };
   return (
     <div
       style={{
         position: "absolute",
-        left: 40,
-        top: cardY(i, n),
-        width: CARD,
-        height: CARD,
+        left: box.x,
+        top: box.y,
+        width: box.w,
+        height: box.h,
         borderRadius: 26,
         overflow: "hidden",
         background: c.white,
         border: `8px solid ${c.white}`,
         boxShadow: "0 18px 40px rgba(30,26,24,0.22)",
-        transform: `translateX(${(1 - p) * -380}px) scale(${0.85 + p * 0.15})`,
+        transform: grid
+          ? `translateY(${(1 - p) * 120}px) scale(${0.8 + p * 0.2}) rotate(${(1 - p) * (i % 2 ? 6 : -6)}deg)`
+          : `translateX(${(1 - p) * -380}px) scale(${0.85 + p * 0.15})`,
         opacity: Math.min(1, p * 1.5),
       }}
     >
@@ -167,7 +185,7 @@ const Caption: React.FC<{ text: string; from: number; to: number }> = ({ text, f
   );
 };
 
-export const KatyLook: React.FC<KatyLookProps> = ({ avatar, avatarPosition, hook, pieces, reveal, captions }) => (
+export const KatyLook: React.FC<KatyLookProps> = ({ avatar, avatarPosition, hook, pieces, piecesLayout, reveal, captions }) => (
   <AbsoluteFill style={{ background: c.wall }}>
     {/* Avatar qui parle, moitié basse (sa piste audio est la voix off) */}
     <div style={{ position: "absolute", left: 0, top: SPLIT - 40, width: 1080, height: 1920 - SPLIT + 40, overflow: "hidden" }}>
@@ -186,9 +204,9 @@ export const KatyLook: React.FC<KatyLookProps> = ({ avatar, avatarPosition, hook
 
     <HookTitle {...hook} />
     {pieces.map((p, i) => (
-      <PieceCard key={p.photo} {...p} i={i} n={pieces.length} />
+      <PieceCard key={p.photo} {...p} i={i} n={pieces.length} grid={piecesLayout === "grid"} />
     ))}
-    <Reveal {...reveal} />
+    {reveal ? <Reveal {...reveal} /> : null}
     {captions.map((cap) => (
       <Caption key={cap.text + cap.from} {...cap} />
     ))}
