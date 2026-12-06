@@ -3,3 +3,4 @@ out
 remotion-videos.zip
 public/*.mp4
 .drive-folder
+.claude/settings.local.json
