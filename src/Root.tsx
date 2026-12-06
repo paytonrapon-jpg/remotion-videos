@@ -57,7 +57,7 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         durationInFrames={Math.round(siennaDuration * 30)}
-        defaultProps={{ avatarVideo: null as string | null }}
+        defaultProps={{ avatarVideo: "sienna/katy-talking.mp4" as string | null }}
       />
     </>
   );

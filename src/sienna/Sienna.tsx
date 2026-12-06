@@ -75,7 +75,7 @@ const Avatar: React.FC<SiennaProps> = ({ avatarVideo }) => {
       <OffthreadVideo
         src={staticFile(avatarVideo)}
         muted
-        style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 20%" }}
+        style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 0%" }}
       />
     );
   }
