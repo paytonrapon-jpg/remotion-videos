@@ -1,0 +1,562 @@
+[
+{
+"start": 0.0,
+"end": 0.36,
+"word": "Est-ce"
+},
+{
+"start": 0.36,
+"end": 0.46,
+"word": "que"
+},
+{
+"start": 0.46,
+"end": 0.58,
+"word": "c'est"
+},
+{
+"start": 0.58,
+"end": 0.68,
+"word": "le"
+},
+{
+"start": 0.68,
+"end": 1.0,
+"word": "restaurant"
+},
+{
+"start": 1.0,
+"end": 1.46,
+"word": "italien"
+},
+{
+"start": 1.46,
+"end": 1.9,
+"word": "préféré"
+},
+{
+"start": 1.9,
+"end": 2.08,
+"word": "de"
+},
+{
+"start": 2.08,
+"end": 2.26,
+"word": "Kim"
+},
+{
+"start": 2.26,
+"end": 2.62,
+"word": "Kardashian"
+},
+{
+"start": 2.62,
+"end": 2.92,
+"word": "à"
+},
+{
+"start": 2.92,
+"end": 3.12,
+"word": "Paris ?"
+},
+{
+"start": 3.7,
+"end": 3.82,
+"word": "Il"
+},
+{
+"start": 3.82,
+"end": 4.14,
+"word": "s'appelle"
+},
+{
+"start": 4.14,
+"end": 4.52,
+"word": "Sienna."
+},
+{
+"start": 5.06,
+"end": 5.28,
+"word": "Kim"
+},
+{
+"start": 5.28,
+"end": 5.4,
+"word": "y"
+},
+{
+"start": 5.4,
+"end": 5.4,
+"word": "a"
+},
+{
+"start": 5.4,
+"end": 5.66,
+"word": "déjà"
+},
+{
+"start": 5.66,
+"end": 5.82,
+"word": "été"
+},
+{
+"start": 5.82,
+"end": 6.56,
+"word": "aperçue"
+},
+{
+"start": 6.26,
+"end": 6.56,
+"word": "et"
+},
+{
+"start": 6.56,
+"end": 6.86,
+"word": "Rihanna"
+},
+{
+"start": 6.86,
+"end": 7.08,
+"word": "y"
+},
+{
+"start": 7.08,
+"end": 7.08,
+"word": "est"
+},
+{
+"start": 7.08,
+"end": 7.24,
+"word": "venue"
+},
+{
+"start": 7.24,
+"end": 7.4,
+"word": "plus"
+},
+{
+"start": 7.4,
+"end": 7.56,
+"word": "d'une"
+},
+{
+"start": 7.56,
+"end": 7.8,
+"word": "fois,"
+},
+{
+"start": 7.96,
+"end": 8.24,
+"word": "notamment"
+},
+{
+"start": 8.24,
+"end": 8.52,
+"word": "pour"
+},
+{
+"start": 8.52,
+"end": 8.72,
+"word": "dîner"
+},
+{
+"start": 8.72,
+"end": 8.88,
+"word": "avec"
+},
+{
+"start": 8.88,
+"end": 9.4,
+"word": "A$AP."
+},
+{
+"start": 9.88,
+"end": 10.2,
+"word": "Voici"
+},
+{
+"start": 10.2,
+"end": 10.34,
+"word": "ce"
+},
+{
+"start": 10.34,
+"end": 10.44,
+"word": "que"
+},
+{
+"start": 10.44,
+"end": 10.54,
+"word": "je"
+},
+{
+"start": 10.54,
+"end": 11.06,
+"word": "commanderais."
+},
+{
+"start": 11.54,
+"end": 11.78,
+"word": "Prenez"
+},
+{
+"start": 11.78,
+"end": 11.9,
+"word": "les"
+},
+{
+"start": 11.9,
+"end": 12.32,
+"word": "raviolis"
+},
+{
+"start": 12.62,
+"end": 13.3,
+"word": "maison"
+},
+{
+"start": 12.72,
+"end": 13.3,
+"word": "farcis"
+},
+{
+"start": 13.3,
+"end": 13.36,
+"word": "à"
+},
+{
+"start": 13.36,
+"end": 13.42,
+"word": "la"
+},
+{
+"start": 13.42,
+"end": 13.8,
+"word": "burrata"
+},
+{
+"start": 13.8,
+"end": 14.16,
+"word": "et"
+},
+{
+"start": 14.16,
+"end": 14.24,
+"word": "à"
+},
+{
+"start": 14.24,
+"end": 14.32,
+"word": "la"
+},
+{
+"start": 14.32,
+"end": 14.72,
+"word": "ricotta,"
+},
+{
+"start": 14.98,
+"end": 15.38,
+"word": "servis"
+},
+{
+"start": 15.38,
+"end": 15.52,
+"word": "avec"
+},
+{
+"start": 15.52,
+"end": 15.76,
+"word": "une"
+},
+{
+"start": 15.76,
+"end": 15.9,
+"word": "sauce"
+},
+{
+"start": 15.9,
+"end": 16.06,
+"word": "à"
+},
+{
+"start": 16.06,
+"end": 16.16,
+"word": "la"
+},
+{
+"start": 16.16,
+"end": 16.44,
+"word": "truffe"
+},
+{
+"start": 16.44,
+"end": 16.84,
+"word": "noire."
+},
+{
+"start": 17.18,
+"end": 17.46,
+"word": "Puis"
+},
+{
+"start": 17.8,
+"end": 18.16,
+"word": "commandez"
+},
+{
+"start": 18.16,
+"end": 18.26,
+"word": "un"
+},
+{
+"start": 18.26,
+"end": 18.72,
+"word": "tiramisu"
+},
+{
+"start": 18.72,
+"end": 18.96,
+"word": "pour"
+},
+{
+"start": 18.96,
+"end": 19.16,
+"word": "toute"
+},
+{
+"start": 19.16,
+"end": 19.36,
+"word": "la"
+},
+{
+"start": 19.36,
+"end": 19.68,
+"word": "table."
+},
+{
+"start": 20.22,
+"end": 20.36,
+"word": "Et"
+},
+{
+"start": 20.36,
+"end": 20.48,
+"word": "si"
+},
+{
+"start": 20.48,
+"end": 20.62,
+"word": "vous"
+},
+{
+"start": 20.62,
+"end": 20.94,
+"word": "cherchez"
+},
+{
+"start": 20.94,
+"end": 21.08,
+"word": "une"
+},
+{
+"start": 21.08,
+"end": 21.32,
+"word": "ambiance"
+},
+{
+"start": 21.32,
+"end": 21.74,
+"word": "festive,"
+},
+{
+"start": 22.1,
+"end": 22.52,
+"word": "réservez"
+},
+{
+"start": 22.52,
+"end": 22.62,
+"word": "pour"
+},
+{
+"start": 22.62,
+"end": 22.72,
+"word": "le"
+},
+{
+"start": 22.72,
+"end": 23.0,
+"word": "service"
+},
+{
+"start": 23.0,
+"end": 23.18,
+"word": "de"
+},
+{
+"start": 23.18,
+"end": 23.82,
+"word": "22h."
+},
+{
+"start": 24.24,
+"end": 24.5,
+"word": "C'est"
+},
+{
+"start": 24.5,
+"end": 24.62,
+"word": "à"
+},
+{
+"start": 24.62,
+"end": 24.7,
+"word": "ce"
+},
+{
+"start": 24.7,
+"end": 25.06,
+"word": "moment-là"
+},
+{
+"start": 25.06,
+"end": 25.14,
+"word": "que"
+},
+{
+"start": 25.14,
+"end": 25.26,
+"word": "la"
+},
+{
+"start": 25.26,
+"end": 25.48,
+"word": "musique"
+},
+{
+"start": 25.48,
+"end": 25.9,
+"word": "monte,"
+},
+{
+"start": 26.22,
+"end": 26.36,
+"word": "tout"
+},
+{
+"start": 26.36,
+"end": 26.48,
+"word": "le"
+},
+{
+"start": 26.48,
+"end": 26.62,
+"word": "monde"
+},
+{
+"start": 26.62,
+"end": 27.04,
+"word": "commande"
+},
+{
+"start": 27.04,
+"end": 27.14,
+"word": "un"
+},
+{
+"start": 27.14,
+"end": 27.32,
+"word": "autre"
+},
+{
+"start": 27.32,
+"end": 27.94,
+"word": "verre"
+},
+{
+"start": 27.94,
+"end": 28.06,
+"word": "et"
+},
+{
+"start": 28.06,
+"end": 28.16,
+"word": "le"
+},
+{
+"start": 28.16,
+"end": 28.38,
+"word": "dîner"
+},
+{
+"start": 28.38,
+"end": 28.58,
+"word": "se"
+},
+{
+"start": 28.58,
+"end": 29.06,
+"word": "transforme"
+},
+{
+"start": 29.06,
+"end": 29.12,
+"word": "en"
+},
+{
+"start": 29.12,
+"end": 29.46,
+"word": "soirée."
+},
+{
+"start": 29.46,
+"end": 30.28,
+"word": "Gardez"
+},
+{
+"start": 30.28,
+"end": 30.52,
+"word": "Sienna"
+},
+{
+"start": 30.52,
+"end": 30.82,
+"word": "en"
+},
+{
+"start": 30.82,
+"end": 31.04,
+"word": "tête"
+},
+{
+"start": 31.04,
+"end": 31.32,
+"word": "pour"
+},
+{
+"start": 31.32,
+"end": 31.48,
+"word": "votre"
+},
+{
+"start": 31.48,
+"end": 31.82,
+"word": "prochain"
+},
+{
+"start": 31.82,
+"end": 32.16,
+"word": "voyage"
+},
+{
+"start": 32.16,
+"end": 32.3,
+"word": "à"
+},
+{
+"start": 32.3,
+"end": 32.54,
+"word": "Paris."
+}
+]

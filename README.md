@@ -27,6 +27,7 @@ La vidéo arrive dans **Mon Drive › Vidéos Remotion**, nommée avec la date d
 | Nom | Vidéo |
 |---|---|
 | `EmptyLegGvaMpl` | Reel du vol Genève → Montpellier |
+| `Sienna` | Reel « Sienna, le resto italien préféré de Kim à Paris » (images en haut, avatar en bas) |
 | `RdvClient` | Vidéo face caméra « RDV client » (nécessite `public/rdv.mp4`, non inclus dans le dépôt) |
 | `TalkingHead` | Démo du modèle face caméra |
 | `HelloWorld` | Exemple de départ |

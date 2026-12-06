@@ -2,6 +2,7 @@ import { Composition } from "remotion";
 import { EmptyLeg, emptyLegDuration } from "./emptyleg/EmptyLeg";
 import { gvaMpl } from "./emptyleg/gva-mpl";
 import { HelloWorld } from "./HelloWorld";
+import { Sienna, siennaDuration } from "./sienna/Sienna";
 import { demo } from "./talking/demo";
 import { rdv } from "./talking/rdv";
 import { TalkingHead } from "./talking/TalkingHead";
@@ -48,6 +49,15 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         durationInFrames={emptyLegDuration * 30}
         defaultProps={gvaMpl}
+      />
+      <Composition
+        id="Sienna"
+        component={Sienna}
+        fps={30}
+        width={1080}
+        height={1920}
+        durationInFrames={Math.round(siennaDuration * 30)}
+        defaultProps={{ avatarVideo: null as string | null }}
       />
     </>
   );
