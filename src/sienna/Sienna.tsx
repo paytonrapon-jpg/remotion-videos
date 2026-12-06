@@ -80,19 +80,19 @@ const Avatar: React.FC<SiennaProps> = ({ avatarVideo }) => {
     );
   }
   // Photo : léger zoom continu et petit balancement pour la rendre vivante.
-  const zoom = interpolate(frame, [0, durationInFrames], [1.08, 1.2]);
+  const zoom = interpolate(frame, [0, durationInFrames], [1.0, 1.06]);
   const sway = Math.sin(frame / 38) * 0.6;
   const drift = Math.sin(frame / 55) * 8;
   return (
     <Img
-      src={staticFile("sienna/avatar.jpg")}
+      src={staticFile("sienna/katy.jpg")}
       style={{
         width: "100%",
         height: "100%",
         objectFit: "cover",
-        objectPosition: "50% 18%",
+        objectPosition: "50% 0%",
         transform: `scale(${zoom}) rotate(${sway}deg) translateX(${drift}px)`,
-        transformOrigin: "50% 30%",
+        transformOrigin: "50% 20%",
       }}
     />
   );
@@ -170,7 +170,7 @@ export const Sienna: React.FC<SiennaProps> = (props) => {
         </Sequence>
       </AbsoluteFill>
 
-      <AbsoluteFill style={{ top: SPLIT, height: 1920 - SPLIT, overflow: "hidden", background: "#d7a96c" }}>
+      <AbsoluteFill style={{ top: SPLIT, height: 1920 - SPLIT, overflow: "hidden", background: "#e9ecef" }}>
         <Avatar {...props} />
       </AbsoluteFill>
 
