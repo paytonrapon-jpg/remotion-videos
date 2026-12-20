@@ -217,7 +217,7 @@ const Sparkles: React.FC<{ seed?: number; count?: number }> = ({ seed = 1, count
   );
 };
 
-// Logo FITSTYLE en haut de l'écran.
+// Logo @luxbeouty.hair en haut de l'écran.
 const Logo: React.FC<{ scale?: number; delay?: number }> = ({ scale = 0.7, delay = 0 }) => {
   const { frame, pop } = useT();
   const p = pop(delay, 16);
@@ -227,7 +227,7 @@ const Logo: React.FC<{ scale?: number; delay?: number }> = ({ scale = 0.7, delay
       style={{
         opacity: p,
         transform: `translateY(${(1 - p) * -30}px) scale(${scale})`,
-        padding: "22px 56px",
+        padding: "20px 52px 18px",
         borderRadius: 999,
         background: "rgba(40, 8, 30, 0.55)",
         border: "1.5px solid rgba(233, 201, 139, 0.6)",
@@ -250,7 +250,24 @@ const Logo: React.FC<{ scale?: number; delay?: number }> = ({ scale = 0.7, delay
           color: "transparent",
         }}
       >
-        FITSTYLE
+        @LUXBEOUTY
+      </div>
+      <div
+        style={{
+          marginTop: 10,
+          display: "flex",
+          alignItems: "center",
+          gap: 16,
+          color: c.cream,
+          fontSize: 26,
+          fontWeight: 300,
+          letterSpacing: "0.5em",
+          marginRight: "-0.5em",
+        }}
+      >
+        <span style={{ width: 40, height: 1.5, background: c.gold }} />
+        HAIR
+        <span style={{ width: 40, height: 1.5, background: c.gold, marginLeft: "-0.5em" }} />
       </div>
     </div>
   );
