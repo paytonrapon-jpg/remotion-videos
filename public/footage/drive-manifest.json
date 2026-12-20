@@ -515,5 +515,45 @@
     ],
     "watermark": "Logo @filippi.jets et titres incrustés (« GLOBAL 7500 VS », « G700 ») sur toute la durée : ne pas utiliser.",
     "note": "Logo d'un autre compte sur toute la durée : NE PAS UTILISER."
+  },
+  {
+    "file": "footage/drive/fe3cc16b9a7049ec9be2e8da1b083ccf.mp4",
+    "duration": 17.5,
+    "tags": [
+      "jet",
+      "tarmac",
+      "voiture",
+      "transfert VIP"
+    ],
+    "watermark": "Logo @aluxe.prive à partir de 8,9 s : n'utiliser que 0 à 8,8 s. Même tournage que 161b235a….",
+    "segments": [
+      {
+        "from": 0.0,
+        "to": 5.8,
+        "tags": [
+          "jet",
+          "voiture"
+        ],
+        "label": "Jet noir vu à travers le pare-brise (même plan que 161b)"
+      },
+      {
+        "from": 6.0,
+        "to": 7.4,
+        "tags": [
+          "voiture",
+          "jet"
+        ],
+        "label": "Plan large : SUV noir devant l'escalier du jet"
+      },
+      {
+        "from": 7.5,
+        "to": 8.8,
+        "tags": [
+          "voiture"
+        ],
+        "label": "Calandre du SUV, jet derrière"
+      }
+    ],
+    "usable_seconds": 8.6
   }
 ]
