@@ -218,7 +218,7 @@ const Sparkles: React.FC<{ seed?: number; count?: number }> = ({ seed = 1, count
 };
 
 // Logo @luxbeouty.hair en haut de l'écran.
-const Logo: React.FC<{ scale?: number; delay?: number }> = ({ scale = 0.7, delay = 0 }) => {
+export const Logo: React.FC<{ scale?: number; delay?: number }> = ({ scale = 0.7, delay = 0 }) => {
   const { frame, pop } = useT();
   const p = pop(delay, 16);
   const sweep = ((frame % 120) / 120) * 260 - 80;
