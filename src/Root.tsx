@@ -2,6 +2,7 @@ import { Composition } from "remotion";
 import { EmptyLeg, emptyLegDuration } from "./emptyleg/EmptyLeg";
 import { gvaMpl } from "./emptyleg/gva-mpl";
 import { HelloWorld } from "./HelloWorld";
+import { LaceSpray, laceSprayDuration } from "./lacespray/LaceSpray";
 import { demo } from "./talking/demo";
 import { rdv } from "./talking/rdv";
 import { TalkingHead } from "./talking/TalkingHead";
@@ -48,6 +49,14 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         durationInFrames={emptyLegDuration * 30}
         defaultProps={gvaMpl}
+      />
+      <Composition
+        id="LaceSpray"
+        component={LaceSpray}
+        fps={30}
+        width={1080}
+        height={1920}
+        durationInFrames={laceSprayDuration}
       />
     </>
   );
