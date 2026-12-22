@@ -555,5 +555,54 @@
       }
     ],
     "usable_seconds": 8.6
+  },
+  {
+    "file": "footage/drive/0c62-clean-user.mp4",
+    "duration": 8.4,
+    "tags": [
+      "hélicoptère",
+      "villa",
+      "van VIP",
+      "voiture",
+      "soleil"
+    ],
+    "watermark": "Version sans logo envoyée par l'utilisatrice dans la conversation (pas dans le Drive) : aucun logo ni texte.",
+    "segments": [
+      {
+        "from": 0.0,
+        "to": 1.6,
+        "tags": [
+          "hélicoptère"
+        ],
+        "label": "Hélicoptère qui se pose, palmiers"
+      },
+      {
+        "from": 1.6,
+        "to": 4.5,
+        "tags": [
+          "van VIP"
+        ],
+        "label": "Van noir qui avance"
+      },
+      {
+        "from": 4.5,
+        "to": 6.0,
+        "tags": [
+          "van VIP",
+          "jardin"
+        ],
+        "label": "Van, jardin et voiturettes"
+      },
+      {
+        "from": 6.0,
+        "to": 8.4,
+        "tags": [
+          "voiture"
+        ],
+        "label": "Voiture de sport grise devant la villa"
+      }
+    ],
+    "usable_seconds": 8.4,
+    "note": "Le fichier n'est que dans cette session : le redéposer dans le Drive pour la tâche automatique."
   }
 ]
