@@ -175,7 +175,7 @@ const Pill: React.FC<{
   );
 };
 
-const Heart: React.FC<{ size: number; color?: string }> = ({ size, color = "white" }) => (
+export const Heart: React.FC<{ size: number; color?: string }> = ({ size, color = "white" }) => (
   <svg width={size} height={size} viewBox="0 0 24 24">
     <path
       d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.2 0 3.6 1.3 4.2 2.4.6-1.1 2-2.4 4.2-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"
@@ -188,7 +188,7 @@ const Heart: React.FC<{ size: number; color?: string }> = ({ size, color = "whit
 );
 
 // Petites étincelles qui scintillent.
-const Sparkles: React.FC<{ seed?: number; count?: number }> = ({ seed = 1, count = 14 }) => {
+export const Sparkles: React.FC<{ seed?: number; count?: number }> = ({ seed = 1, count = 14 }) => {
   const { frame } = useT();
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>

@@ -4,6 +4,7 @@ import { gvaMpl } from "./emptyleg/gva-mpl";
 import { HelloWorld } from "./HelloWorld";
 import { LaceSpray, laceSprayDuration } from "./lacespray/LaceSpray";
 import { LaceSprayPoster } from "./lacespray/LaceSprayPoster";
+import { laceImageVariants, LaceSprayImage } from "./lacespray/LaceSprayImages";
 import { demo } from "./talking/demo";
 import { rdv } from "./talking/rdv";
 import { TalkingHead } from "./talking/TalkingHead";
@@ -67,6 +68,18 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         durationInFrames={60}
       />
+      {laceImageVariants.map((v) => (
+        <Composition
+          key={v}
+          id={`LaceImage-${v}`}
+          component={LaceSprayImage}
+          fps={30}
+          width={1080}
+          height={1920}
+          durationInFrames={60}
+          defaultProps={{ variant: v }}
+        />
+      ))}
     </>
   );
 };
