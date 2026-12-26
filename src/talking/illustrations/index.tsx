@@ -282,6 +282,70 @@ const Comment: React.FC<Props> = ({ size, color = colors.accent }) => {
   );
 };
 
+const Sparkles: React.FC<Props> = ({ size, color = colors.highlight }) => {
+  const frame = useCurrentFrame();
+  const stars = [
+    { x: 50, y: 50, r: 30, d: 0 },
+    { x: 20, y: 24, r: 13, d: 8 },
+    { x: 80, y: 76, r: 15, d: 14 },
+    { x: 82, y: 20, r: 9, d: 20 },
+  ];
+  return (
+    <svg width={size} height={size} viewBox="0 0 100 100">
+      {stars.map((s, i) => {
+        const pulse = 0.75 + 0.25 * Math.sin((frame - s.d) / 6);
+        const k = Math.min(1, Math.max(0, (frame - s.d) / 8)) * pulse;
+        const r = s.r * k;
+        return (
+          <path
+            key={i}
+            d={`M${s.x} ${s.y - r} Q${s.x} ${s.y} ${s.x + r} ${s.y} Q${s.x} ${s.y} ${s.x} ${s.y + r} Q${s.x} ${s.y} ${s.x - r} ${s.y} Q${s.x} ${s.y} ${s.x} ${s.y - r} Z`}
+            fill={i === 0 ? color : colors.accent}
+            transform={`rotate(${frame * (i % 2 ? -1 : 1)} ${s.x} ${s.y})`}
+          />
+        );
+      })}
+    </svg>
+  );
+};
+
+const Stairs: React.FC<Props> = ({ size, color = colors.accent }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const steps = [0, 1, 2, 3];
+  const climb = interpolate(frame, [18, 45], [0, 3], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const step = Math.floor(climb);
+  const hop = Math.sin((climb - step) * Math.PI) * 6;
+  return (
+    <svg width={size} height={size} viewBox="0 0 100 100">
+      {steps.map((i) => {
+        const p = spring({ frame: frame - i * 4, fps, config: { damping: 13 } });
+        const h = (i + 1) * 18 * p;
+        return <rect key={i} x={10 + i * 20} y={92 - h} width={20} height={h} fill={color} opacity={0.45 + i * 0.18} />;
+      })}
+      <circle cx={20 + Math.min(3, climb) * 20} cy={92 - (Math.min(3, step) + 1) * 18 - 9 - hop} r={7} fill={colors.ink} />
+    </svg>
+  );
+};
+
+const CommentHeart: React.FC<Props> = ({ size, color = colors.accent }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pop = spring({ frame, fps, config: { damping: 9 } });
+  const heart = spring({ frame: frame - 12, fps, config: { damping: 7 } });
+  const beat = 1 + Math.max(0, Math.sin(frame / 4)) * 0.12;
+  return (
+    <svg width={size} height={size} viewBox="0 0 100 100">
+      <g transform={`translate(50 46) scale(${pop}) translate(-50 -46)`}>
+        <path d="M50 10 C74 10 90 24 90 42 C90 60 74 74 50 74 C44 74 39 73 34 71 L16 82 L22 65 C14 59 10 51 10 42 C10 24 26 10 50 10 Z" fill={color} />
+      </g>
+      <g transform={`translate(50 42) scale(${heart * beat})`}>
+        <path d="M0 14 C-22 -2 -18 -20 -6 -20 C-2 -20 0 -16 0 -14 C0 -16 2 -20 6 -20 C18 -20 22 -2 0 14 Z" fill={colors.cream} />
+      </g>
+    </svg>
+  );
+};
+
 export const Illustration: React.FC<Props & { name: IllustrationName }> = ({
   name,
   ...props
@@ -311,5 +375,11 @@ export const Illustration: React.FC<Props & { name: IllustrationName }> = ({
       return <ThumbsUp {...props} />;
     case "comment":
       return <Comment {...props} />;
+    case "sparkles":
+      return <Sparkles {...props} />;
+    case "stairs":
+      return <Stairs {...props} />;
+    case "comment-heart":
+      return <CommentHeart {...props} />;
   }
 };

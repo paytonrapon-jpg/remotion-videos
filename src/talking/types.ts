@@ -10,7 +10,10 @@ export type IllustrationName =
   | "chat"
   | "stopwatch"
   | "thumbs-up"
-  | "comment";
+  | "comment"
+  | "sparkles"
+  | "stairs"
+  | "comment-heart";
 
 // Tous les temps sont en secondes, par rapport au début de la vidéo.
 import { ScreenCardProps } from "./ScreenCard";
@@ -38,7 +41,17 @@ export type Overlay =
       title: string;
       text: string;
     }
-  | ({ type: "screen"; start: number; end: number } & ScreenCardProps);
+  | ({ type: "screen"; start: number; end: number } & ScreenCardProps)
+  | { type: "title"; start: number; end: number; lines: string[]; highlight?: number }
+  | {
+      type: "chips";
+      start: number;
+      end: number;
+      title?: string;
+      // Temps relatifs au début de la carte.
+      items: { text: string; at: number }[];
+      strikeAt?: number;
+    };
 
 export type Word = {
   start: number;

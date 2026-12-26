@@ -13,6 +13,8 @@ import { IllustrationCard } from "./IllustrationCard";
 import { KeywordCard } from "./KeywordCard";
 import { PromptCard } from "./PromptCard";
 import { ScreenCard } from "./ScreenCard";
+import { ChipsCard } from "./ChipsCard";
+import { TitleCard } from "./TitleCard";
 import { colors, fontFamily } from "./theme";
 import { TalkingHeadProps } from "./types";
 
@@ -100,6 +102,10 @@ export const TalkingHead: React.FC<TalkingHeadProps> = ({ videoSrc, overlays, ca
             <PromptCard title={o.title} text={o.text} />
           ) : o.type === "screen" ? (
             <ScreenCard {...o} />
+          ) : o.type === "title" ? (
+            <TitleCard lines={o.lines} highlight={o.highlight} />
+          ) : o.type === "chips" ? (
+            <ChipsCard title={o.title} items={o.items} strikeAt={o.strikeAt} />
           ) : (
             <IllustrationCard name={o.name} label={o.label} />
           )}
