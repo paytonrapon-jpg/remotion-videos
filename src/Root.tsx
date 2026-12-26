@@ -4,6 +4,7 @@ import { gvaMpl } from "./emptyleg/gva-mpl";
 import { HelloWorld } from "./HelloWorld";
 import { demo } from "./talking/demo";
 import { rdv } from "./talking/rdv";
+import { spirituel } from "./talking/spirituel";
 import { TalkingHead } from "./talking/TalkingHead";
 
 export const RemotionRoot: React.FC = () => {
@@ -48,6 +49,17 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         durationInFrames={emptyLegDuration * 30}
         defaultProps={gvaMpl}
+      />
+      <Composition
+        id="Spirituel"
+        component={TalkingHead}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={spirituel}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: Math.round(props.durationInSeconds * 30),
+        })}
       />
     </>
   );

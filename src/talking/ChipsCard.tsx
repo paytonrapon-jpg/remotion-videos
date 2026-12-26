@@ -62,7 +62,7 @@ export const ChipsCard: React.FC<{
                   color: colors.ink,
                   fontFamily,
                   fontWeight: 900,
-                  fontSize: 58,
+                  fontSize: 66,
                   padding: "16px 34px",
                   borderRadius: 999,
                   boxShadow: "0 16px 40px rgba(0,0,0,0.3)",

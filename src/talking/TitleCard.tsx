@@ -33,7 +33,7 @@ export const TitleCard: React.FC<{ lines: string[]; highlight?: number }> = ({
                 color: isHighlight ? colors.cream : colors.ink,
                 fontFamily,
                 fontWeight: 900,
-                fontSize: Math.min(110, Math.floor(1500 / line.length)),
+                fontSize: Math.min(110, Math.floor(1250 / line.length)),
                 letterSpacing: -2,
                 padding: "10px 34px",
                 borderRadius: 18,
