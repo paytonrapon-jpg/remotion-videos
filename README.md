@@ -38,3 +38,12 @@ npm run dev
 ```
 
 Ouvre Remotion Studio dans le navigateur.
+
+## Règles HeyGen (validées par Corine)
+
+- **Pas de crédits HeyGen pour les vidéos sur Claude.** Pour ce thème, utiliser une vidéo filmée
+  par Corine (ou une vidéo sans avatar) et ajouter les animations Remotion, qui sont gratuites.
+- **Toujours un devis avant de générer une vidéo HeyGen**, et attendre l'accord de Corine :
+  `npm run devis -- script.txt` donne la durée et le coût estimés.
+- **Demander le look avant de lancer** et ne générer qu'une seule fois : une vidéo annulée
+  en cours de rendu est facturée quand même.

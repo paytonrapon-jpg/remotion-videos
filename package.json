@@ -6,7 +6,8 @@
     "dev": "remotion studio",
     "render": "remotion render TalkingHead out/talking-head.mp4",
     "upgrade": "remotion upgrade",
-    "drive": "node scripts/drive.mjs"
+    "drive": "node scripts/drive.mjs",
+    "devis": "node scripts/devis-heygen.mjs"
   },
   "keywords": [],
   "author": "",
