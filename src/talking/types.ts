@@ -73,4 +73,6 @@ export type TalkingHeadProps = {
   durationInSeconds: number;
   overlays: Overlay[];
   captions: Caption[];
+  // Compte Instagram incrusté en haut de la vidéo, ex. "@taliaroyales".
+  handle?: string;
 };

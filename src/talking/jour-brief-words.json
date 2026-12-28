@@ -1,0 +1,602 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.42,
+  "word": "Si"
+ },
+ {
+  "start": 0.42,
+  "end": 0.82,
+  "word": "Claude"
+ },
+ {
+  "start": 0.82,
+  "end": 1.0,
+  "word": "te"
+ },
+ {
+  "start": 1.0,
+  "end": 1.26,
+  "word": "donne"
+ },
+ {
+  "start": 1.26,
+  "end": 1.48,
+  "word": "des"
+ },
+ {
+  "start": 1.48,
+  "end": 1.98,
+  "word": "réponses"
+ },
+ {
+  "start": 1.98,
+  "end": 2.62,
+  "word": "banales,"
+ },
+ {
+  "start": 2.74,
+  "end": 3.18,
+  "word": "c'est"
+ },
+ {
+  "start": 3.18,
+  "end": 3.56,
+  "word": "sûrement"
+ },
+ {
+  "start": 3.56,
+  "end": 3.72,
+  "word": "à"
+ },
+ {
+  "start": 3.72,
+  "end": 3.92,
+  "word": "cause"
+ },
+ {
+  "start": 3.92,
+  "end": 4.12,
+  "word": "de"
+ },
+ {
+  "start": 4.12,
+  "end": 4.36,
+  "word": "cette"
+ },
+ {
+  "start": 4.36,
+  "end": 5.14,
+  "word": "erreur."
+ },
+ {
+  "start": 5.28,
+  "end": 5.38,
+  "word": "Tu"
+ },
+ {
+  "start": 5.38,
+  "end": 5.56,
+  "word": "lui"
+ },
+ {
+  "start": 5.56,
+  "end": 5.98,
+  "word": "demandes"
+ },
+ {
+  "start": 5.98,
+  "end": 6.12,
+  "word": "un"
+ },
+ {
+  "start": 6.12,
+  "end": 6.64,
+  "word": "texte"
+ },
+ {
+  "start": 6.64,
+  "end": 6.76,
+  "word": "en"
+ },
+ {
+  "start": 6.76,
+  "end": 7.04,
+  "word": "une"
+ },
+ {
+  "start": 7.04,
+  "end": 7.32,
+  "word": "seule"
+ },
+ {
+  "start": 7.32,
+  "end": 7.74,
+  "word": "ligne."
+ },
+ {
+  "start": 8.18,
+  "end": 8.28,
+  "word": "Il"
+ },
+ {
+  "start": 8.28,
+  "end": 8.5,
+  "word": "ne"
+ },
+ {
+  "start": 8.5,
+  "end": 8.98,
+  "word": "connaît"
+ },
+ {
+  "start": 8.98,
+  "end": 9.24,
+  "word": "ni"
+ },
+ {
+  "start": 9.24,
+  "end": 9.44,
+  "word": "ton"
+ },
+ {
+  "start": 9.44,
+  "end": 9.86,
+  "word": "client,"
+ },
+ {
+  "start": 10.36,
+  "end": 10.56,
+  "word": "ni"
+ },
+ {
+  "start": 10.56,
+  "end": 10.82,
+  "word": "ton"
+ },
+ {
+  "start": 10.82,
+  "end": 11.4,
+  "word": "offre,"
+ },
+ {
+  "start": 11.6,
+  "end": 11.7,
+  "word": "ni"
+ },
+ {
+  "start": 11.7,
+  "end": 11.9,
+  "word": "ton"
+ },
+ {
+  "start": 11.9,
+  "end": 12.7,
+  "word": "objectif."
+ },
+ {
+  "start": 13.0,
+  "end": 13.26,
+  "word": "Alors"
+ },
+ {
+  "start": 13.26,
+  "end": 13.46,
+  "word": "il"
+ },
+ {
+  "start": 13.46,
+  "end": 13.92,
+  "word": "devine."
+ },
+ {
+  "start": 14.24,
+  "end": 14.42,
+  "word": "Et"
+ },
+ {
+  "start": 14.42,
+  "end": 14.58,
+  "word": "ça"
+ },
+ {
+  "start": 14.58,
+  "end": 14.98,
+  "word": "sonne"
+ },
+ {
+  "start": 14.98,
+  "end": 15.26,
+  "word": "creux."
+ },
+ {
+  "start": 15.8,
+  "end": 15.92,
+  "word": "Mon"
+ },
+ {
+  "start": 15.92,
+  "end": 16.48,
+  "word": "astuce,"
+ },
+ {
+  "start": 16.94,
+  "end": 17.34,
+  "word": "laisse-le"
+ },
+ {
+  "start": 17.34,
+  "end": 17.98,
+  "word": "t'interviewer"
+ },
+ {
+  "start": 17.98,
+  "end": 18.54,
+  "word": "d'abord."
+ },
+ {
+  "start": 18.82,
+  "end": 19.14,
+  "word": "Copie"
+ },
+ {
+  "start": 19.14,
+  "end": 19.38,
+  "word": "ce"
+ },
+ {
+  "start": 19.38,
+  "end": 19.66,
+  "word": "prompt."
+ },
+ {
+  "start": 20.24,
+  "end": 20.5,
+  "word": "Je"
+ },
+ {
+  "start": 20.5,
+  "end": 20.7,
+  "word": "veux"
+ },
+ {
+  "start": 20.7,
+  "end": 20.98,
+  "word": "écrire"
+ },
+ {
+  "start": 20.98,
+  "end": 21.24,
+  "word": "la"
+ },
+ {
+  "start": 21.24,
+  "end": 22.0,
+  "word": "présentation"
+ },
+ {
+  "start": 22.0,
+  "end": 22.14,
+  "word": "de"
+ },
+ {
+  "start": 22.14,
+  "end": 22.24,
+  "word": "mon"
+ },
+ {
+  "start": 22.24,
+  "end": 23.04,
+  "word": "activité."
+ },
+ {
+  "start": 23.18,
+  "end": 23.38,
+  "word": "Avant"
+ },
+ {
+  "start": 23.38,
+  "end": 23.58,
+  "word": "de"
+ },
+ {
+  "start": 23.58,
+  "end": 24.02,
+  "word": "commencer,"
+ },
+ {
+  "start": 24.52,
+  "end": 24.9,
+  "word": "pose-moi"
+ },
+ {
+  "start": 24.9,
+  "end": 25.28,
+  "word": "5"
+ },
+ {
+  "start": 25.28,
+  "end": 25.92,
+  "word": "questions."
+ },
+ {
+  "start": 25.92,
+  "end": 26.38,
+  "word": "Une"
+ },
+ {
+  "start": 26.38,
+  "end": 26.68,
+  "word": "par"
+ },
+ {
+  "start": 26.68,
+  "end": 27.0,
+  "word": "une"
+ },
+ {
+  "start": 27.0,
+  "end": 27.48,
+  "word": "pour"
+ },
+ {
+  "start": 27.48,
+  "end": 27.74,
+  "word": "bien"
+ },
+ {
+  "start": 27.74,
+  "end": 28.26,
+  "word": "comprendre"
+ },
+ {
+  "start": 28.26,
+  "end": 28.52,
+  "word": "mon"
+ },
+ {
+  "start": 28.52,
+  "end": 28.88,
+  "word": "client"
+ },
+ {
+  "start": 28.88,
+  "end": 29.12,
+  "word": "et"
+ },
+ {
+  "start": 29.12,
+  "end": 29.28,
+  "word": "mon"
+ },
+ {
+  "start": 29.28,
+  "end": 30.1,
+  "word": "objectif."
+ },
+ {
+  "start": 30.4,
+  "end": 30.48,
+  "word": "Tu"
+ },
+ {
+  "start": 30.48,
+  "end": 30.88,
+  "word": "réponds"
+ },
+ {
+  "start": 30.88,
+  "end": 31.42,
+  "word": "simplement,"
+ },
+ {
+  "start": 31.68,
+  "end": 31.9,
+  "word": "comme"
+ },
+ {
+  "start": 31.9,
+  "end": 32.08,
+  "word": "dans"
+ },
+ {
+  "start": 32.08,
+  "end": 32.28,
+  "word": "une"
+ },
+ {
+  "start": 32.28,
+  "end": 32.92,
+  "word": "conversation."
+ },
+ {
+  "start": 33.72,
+  "end": 33.76,
+  "word": "Et"
+ },
+ {
+  "start": 33.76,
+  "end": 34.0,
+  "word": "là,"
+ },
+ {
+  "start": 34.24,
+  "end": 34.68,
+  "word": "Claude"
+ },
+ {
+  "start": 34.68,
+  "end": 34.92,
+  "word": "écrit"
+ },
+ {
+  "start": 34.92,
+  "end": 35.16,
+  "word": "à"
+ },
+ {
+  "start": 35.16,
+  "end": 35.46,
+  "word": "partir"
+ },
+ {
+  "start": 35.46,
+  "end": 35.74,
+  "word": "de"
+ },
+ {
+  "start": 35.74,
+  "end": 35.92,
+  "word": "tes"
+ },
+ {
+  "start": 35.92,
+  "end": 36.24,
+  "word": "mots,"
+ },
+ {
+  "start": 36.52,
+  "end": 36.62,
+  "word": "de"
+ },
+ {
+  "start": 36.62,
+  "end": 36.84,
+  "word": "tes"
+ },
+ {
+  "start": 36.84,
+  "end": 37.62,
+  "word": "exemples,"
+ },
+ {
+  "start": 37.76,
+  "end": 37.86,
+  "word": "de"
+ },
+ {
+  "start": 37.86,
+  "end": 38.04,
+  "word": "ta"
+ },
+ {
+  "start": 38.04,
+  "end": 38.58,
+  "word": "réalité."
+ },
+ {
+  "start": 39.52,
+  "end": 40.04,
+  "word": "Résultat,"
+ },
+ {
+  "start": 40.24,
+  "end": 40.32,
+  "word": "un"
+ },
+ {
+  "start": 40.32,
+  "end": 40.82,
+  "word": "texte"
+ },
+ {
+  "start": 40.82,
+  "end": 40.9,
+  "word": "qui"
+ },
+ {
+  "start": 40.9,
+  "end": 41.02,
+  "word": "te"
+ },
+ {
+  "start": 41.02,
+  "end": 41.52,
+  "word": "ressemble"
+ },
+ {
+  "start": 41.52,
+  "end": 42.14,
+  "word": "vraiment."
+ },
+ {
+  "start": 42.6,
+  "end": 43.04,
+  "word": "Écris"
+ },
+ {
+  "start": 43.04,
+  "end": 43.4,
+  "word": "BRIEF"
+ },
+ {
+  "start": 43.4,
+  "end": 43.64,
+  "word": "en"
+ },
+ {
+  "start": 43.64,
+  "end": 44.38,
+  "word": "commentaire"
+ },
+ {
+  "start": 44.38,
+  "end": 44.56,
+  "word": "et"
+ },
+ {
+  "start": 44.56,
+  "end": 44.64,
+  "word": "je"
+ },
+ {
+  "start": 44.64,
+  "end": 44.96,
+  "word": "t'envoie"
+ },
+ {
+  "start": 44.96,
+  "end": 45.1,
+  "word": "le"
+ },
+ {
+  "start": 45.1,
+  "end": 45.36,
+  "word": "guide."
+ },
+ {
+  "start": 45.88,
+  "end": 45.98,
+  "word": "Et"
+ },
+ {
+  "start": 45.98,
+  "end": 46.5,
+  "word": "suis-moi"
+ },
+ {
+  "start": 46.5,
+  "end": 46.7,
+  "word": "pour"
+ },
+ {
+  "start": 46.7,
+  "end": 46.88,
+  "word": "une"
+ },
+ {
+  "start": 46.88,
+  "end": 47.68,
+  "word": "astuce IA"
+ },
+ {
+  "start": 47.68,
+  "end": 47.96,
+  "word": "chaque"
+ },
+ {
+  "start": 47.96,
+  "end": 48.38,
+  "word": "jour."
+ }
+]

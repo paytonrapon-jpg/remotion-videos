@@ -32,7 +32,7 @@ const Placeholder: React.FC = () => (
   </AbsoluteFill>
 );
 
-export const TalkingHead: React.FC<TalkingHeadProps> = ({ videoSrc, overlays, captions }) => {
+export const TalkingHead: React.FC<TalkingHeadProps> = ({ videoSrc, overlays, captions, handle }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -111,6 +111,24 @@ export const TalkingHead: React.FC<TalkingHeadProps> = ({ videoSrc, overlays, ca
           )}
         </Sequence>
       ))}
+
+      {handle ? (
+        <AbsoluteFill style={{ alignItems: "center", paddingTop: 150, opacity: 1 - screenFocus }}>
+          <div
+            style={{
+              fontFamily,
+              fontWeight: 800,
+              fontSize: 50,
+              color: "white",
+              background: "rgba(0,0,0,0.45)",
+              padding: "12px 30px",
+              borderRadius: 18,
+            }}
+          >
+            {handle}
+          </div>
+        </AbsoluteFill>
+      ) : null}
     </AbsoluteFill>
   );
 };

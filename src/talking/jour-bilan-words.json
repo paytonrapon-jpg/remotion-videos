@@ -1,0 +1,557 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.32,
+  "word": "Ne"
+ },
+ {
+  "start": 0.32,
+  "end": 0.62,
+  "word": "commence"
+ },
+ {
+  "start": 0.62,
+  "end": 1.0,
+  "word": "pas"
+ },
+ {
+  "start": 1.0,
+  "end": 1.18,
+  "word": "la"
+ },
+ {
+  "start": 1.18,
+  "end": 1.44,
+  "word": "nouvelle"
+ },
+ {
+  "start": 1.44,
+  "end": 1.94,
+  "word": "année"
+ },
+ {
+  "start": 1.94,
+  "end": 2.2,
+  "word": "sans"
+ },
+ {
+  "start": 2.2,
+  "end": 2.62,
+  "word": "avoir"
+ },
+ {
+  "start": 2.62,
+  "end": 2.9,
+  "word": "fait"
+ },
+ {
+  "start": 2.9,
+  "end": 3.16,
+  "word": "ça."
+ },
+ {
+  "start": 3.62,
+  "end": 4.04,
+  "word": "Chaque"
+ },
+ {
+  "start": 4.04,
+  "end": 4.24,
+  "word": "fin"
+ },
+ {
+  "start": 4.24,
+  "end": 4.72,
+  "word": "d'année,"
+ },
+ {
+  "start": 4.98,
+  "end": 5.06,
+  "word": "on"
+ },
+ {
+  "start": 5.06,
+  "end": 5.28,
+  "word": "se"
+ },
+ {
+  "start": 5.28,
+  "end": 5.72,
+  "word": "fixe"
+ },
+ {
+  "start": 5.72,
+  "end": 6.1,
+  "word": "dix"
+ },
+ {
+  "start": 6.1,
+  "end": 6.88,
+  "word": "objectifs."
+ },
+ {
+  "start": 7.18,
+  "end": 7.44,
+  "word": "Et"
+ },
+ {
+  "start": 7.44,
+  "end": 7.6,
+  "word": "en"
+ },
+ {
+  "start": 7.6,
+  "end": 8.14,
+  "word": "février,"
+ },
+ {
+  "start": 8.52,
+  "end": 8.58,
+  "word": "on"
+ },
+ {
+  "start": 8.58,
+  "end": 8.74,
+  "word": "les"
+ },
+ {
+  "start": 8.74,
+  "end": 8.9,
+  "word": "a"
+ },
+ {
+  "start": 8.9,
+  "end": 9.44,
+  "word": "oubliés."
+ },
+ {
+  "start": 9.86,
+  "end": 9.96,
+  "word": "Le"
+ },
+ {
+  "start": 9.96,
+  "end": 10.4,
+  "word": "problème"
+ },
+ {
+  "start": 10.4,
+  "end": 11.1,
+  "word": "?"
+ },
+ {
+  "start": 11.1,
+  "end": 11.2,
+  "word": "On"
+ },
+ {
+  "start": 11.2,
+  "end": 11.36,
+  "word": "n'a"
+ },
+ {
+  "start": 11.36,
+  "end": 11.5,
+  "word": "pas"
+ },
+ {
+  "start": 11.5,
+  "end": 12.14,
+  "word": "regardé"
+ },
+ {
+  "start": 12.14,
+  "end": 12.26,
+  "word": "ce"
+ },
+ {
+  "start": 12.26,
+  "end": 12.38,
+  "word": "qui"
+ },
+ {
+  "start": 12.38,
+  "end": 12.54,
+  "word": "a"
+ },
+ {
+  "start": 12.54,
+  "end": 12.92,
+  "word": "vraiment"
+ },
+ {
+  "start": 12.92,
+  "end": 13.42,
+  "word": "marché."
+ },
+ {
+  "start": 14.0,
+  "end": 14.2,
+  "word": "Alors"
+ },
+ {
+  "start": 14.2,
+  "end": 14.5,
+  "word": "fais"
+ },
+ {
+  "start": 14.5,
+  "end": 14.68,
+  "word": "ton"
+ },
+ {
+  "start": 14.68,
+  "end": 15.06,
+  "word": "BILAN"
+ },
+ {
+  "start": 15.06,
+  "end": 15.36,
+  "word": "avec"
+ },
+ {
+  "start": 15.36,
+  "end": 15.86,
+  "word": "Claude."
+ },
+ {
+  "start": 16.34,
+  "end": 16.7,
+  "word": "Colle"
+ },
+ {
+  "start": 16.7,
+  "end": 16.76,
+  "word": "tes"
+ },
+ {
+  "start": 16.76,
+  "end": 16.98,
+  "word": "notes"
+ },
+ {
+  "start": 16.98,
+  "end": 17.22,
+  "word": "de"
+ },
+ {
+  "start": 17.22,
+  "end": 17.62,
+  "word": "l'année,"
+ },
+ {
+  "start": 17.88,
+  "end": 18.04,
+  "word": "même"
+ },
+ {
+  "start": 18.04,
+  "end": 18.32,
+  "word": "en"
+ },
+ {
+  "start": 18.32,
+  "end": 18.6,
+  "word": "vrac,"
+ },
+ {
+  "start": 18.96,
+  "end": 19.14,
+  "word": "puis"
+ },
+ {
+  "start": 19.14,
+  "end": 19.62,
+  "word": "écris,"
+ },
+ {
+  "start": 20.24,
+  "end": 20.64,
+  "word": "voici"
+ },
+ {
+  "start": 20.64,
+  "end": 20.82,
+  "word": "mes"
+ },
+ {
+  "start": 20.82,
+  "end": 21.04,
+  "word": "notes"
+ },
+ {
+  "start": 21.04,
+  "end": 21.28,
+  "word": "de"
+ },
+ {
+  "start": 21.28,
+  "end": 21.6,
+  "word": "l'année."
+ },
+ {
+  "start": 21.8,
+  "end": 22.1,
+  "word": "Dis-moi"
+ },
+ {
+  "start": 22.1,
+  "end": 22.24,
+  "word": "ce"
+ },
+ {
+  "start": 22.24,
+  "end": 22.32,
+  "word": "qui"
+ },
+ {
+  "start": 22.32,
+  "end": 22.46,
+  "word": "a"
+ },
+ {
+  "start": 22.46,
+  "end": 22.86,
+  "word": "marché,"
+ },
+ {
+  "start": 23.2,
+  "end": 23.28,
+  "word": "ce"
+ },
+ {
+  "start": 23.28,
+  "end": 23.44,
+  "word": "que"
+ },
+ {
+  "start": 23.44,
+  "end": 23.56,
+  "word": "je"
+ },
+ {
+  "start": 23.56,
+  "end": 23.68,
+  "word": "dois"
+ },
+ {
+  "start": 23.68,
+  "end": 24.18,
+  "word": "arrêter,"
+ },
+ {
+  "start": 24.66,
+  "end": 24.76,
+  "word": "et"
+ },
+ {
+  "start": 24.76,
+  "end": 25.48,
+  "word": "propose-moi"
+ },
+ {
+  "start": 25.48,
+  "end": 25.86,
+  "word": "trois"
+ },
+ {
+  "start": 25.86,
+  "end": 26.64,
+  "word": "priorités"
+ },
+ {
+  "start": 26.64,
+  "end": 26.84,
+  "word": "pour"
+ },
+ {
+  "start": 26.84,
+  "end": 27.0,
+  "word": "les"
+ },
+ {
+  "start": 27.0,
+  "end": 27.3,
+  "word": "trois"
+ },
+ {
+  "start": 27.3,
+  "end": 27.8,
+  "word": "prochains"
+ },
+ {
+  "start": 27.8,
+  "end": 28.04,
+  "word": "mois."
+ },
+ {
+  "start": 28.04,
+  "end": 28.64,
+  "word": "En"
+ },
+ {
+  "start": 28.64,
+  "end": 28.88,
+  "word": "quelques"
+ },
+ {
+  "start": 28.88,
+  "end": 29.38,
+  "word": "minutes,"
+ },
+ {
+  "start": 29.62,
+  "end": 29.84,
+  "word": "tu"
+ },
+ {
+  "start": 29.84,
+  "end": 29.98,
+  "word": "y"
+ },
+ {
+  "start": 29.98,
+  "end": 30.14,
+  "word": "vois"
+ },
+ {
+  "start": 30.14,
+  "end": 30.36,
+  "word": "plus"
+ },
+ {
+  "start": 30.36,
+  "end": 30.68,
+  "word": "clair."
+ },
+ {
+  "start": 31.12,
+  "end": 31.44,
+  "word": "Trois"
+ },
+ {
+  "start": 31.44,
+  "end": 32.2,
+  "word": "priorités,"
+ },
+ {
+  "start": 32.44,
+  "end": 32.5,
+  "word": "pas"
+ },
+ {
+  "start": 32.5,
+  "end": 32.92,
+  "word": "dix."
+ },
+ {
+  "start": 33.44,
+  "end": 33.52,
+  "word": "Et"
+ },
+ {
+  "start": 33.52,
+  "end": 33.68,
+  "word": "tu"
+ },
+ {
+  "start": 33.68,
+  "end": 33.9,
+  "word": "sais"
+ },
+ {
+  "start": 33.9,
+  "end": 34.12,
+  "word": "par"
+ },
+ {
+  "start": 34.12,
+  "end": 34.26,
+  "word": "quoi"
+ },
+ {
+  "start": 34.26,
+  "end": 34.8,
+  "word": "commencer."
+ },
+ {
+  "start": 35.3,
+  "end": 35.66,
+  "word": "Écris"
+ },
+ {
+  "start": 35.66,
+  "end": 36.18,
+  "word": "BILAN"
+ },
+ {
+  "start": 36.18,
+  "end": 36.32,
+  "word": "en"
+ },
+ {
+  "start": 36.32,
+  "end": 37.02,
+  "word": "commentaire"
+ },
+ {
+  "start": 37.02,
+  "end": 37.18,
+  "word": "et"
+ },
+ {
+  "start": 37.18,
+  "end": 37.3,
+  "word": "je"
+ },
+ {
+  "start": 37.3,
+  "end": 37.7,
+  "word": "t'envoie"
+ },
+ {
+  "start": 37.7,
+  "end": 37.82,
+  "word": "le"
+ },
+ {
+  "start": 37.82,
+  "end": 38.08,
+  "word": "guide."
+ },
+ {
+  "start": 38.56,
+  "end": 38.66,
+  "word": "Et"
+ },
+ {
+  "start": 38.66,
+  "end": 39.18,
+  "word": "suis-moi"
+ },
+ {
+  "start": 39.18,
+  "end": 39.38,
+  "word": "pour"
+ },
+ {
+  "start": 39.38,
+  "end": 39.56,
+  "word": "une"
+ },
+ {
+  "start": 39.56,
+  "end": 40.4,
+  "word": "astuce IA"
+ },
+ {
+  "start": 40.4,
+  "end": 40.74,
+  "word": "chaque"
+ },
+ {
+  "start": 40.74,
+  "end": 41.18,
+  "word": "jour."
+ }
+]
