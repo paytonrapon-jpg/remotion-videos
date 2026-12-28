@@ -604,5 +604,107 @@
     ],
     "usable_seconds": 8.4,
     "note": "Le fichier n'est que dans cette session : le redéposer dans le Drive pour la tâche automatique."
+  },
+  {
+    "file": "footage/drive/cb3f01dbb5e5417fad89aeef6617ad3d.mp4",
+    "drive_id": "110QMR5tdRfqp1pWIPis7guPu2v_LL6E0",
+    "duration": 8.7,
+    "tags": [
+      "cabine",
+      "hublot",
+      "salon",
+      "repas"
+    ],
+    "watermark": "Version sans logo déposée par l'utilisatrice (27/12) : aucun logo ni texte.",
+    "segments": [
+      {
+        "from": 0.5,
+        "to": 2.0,
+        "tags": [
+          "cabine",
+          "repas"
+        ],
+        "label": "Table avec repas, fauteuils bordeaux et bleus"
+      },
+      {
+        "from": 2.0,
+        "to": 3.4,
+        "tags": [
+          "cabine",
+          "hublot"
+        ],
+        "label": "Hublots et écran de cabine"
+      },
+      {
+        "from": 3.5,
+        "to": 5.5,
+        "tags": [
+          "cabine",
+          "salon"
+        ],
+        "label": "Canapés crème, coussins jaunes"
+      },
+      {
+        "from": 5.5,
+        "to": 6.9,
+        "tags": [
+          "cabine"
+        ],
+        "label": "Allée de cabine, fauteuil bleu"
+      },
+      {
+        "from": 7.0,
+        "to": 8.6,
+        "tags": [
+          "hublot",
+          "aile"
+        ],
+        "label": "Aile vue par le hublot"
+      }
+    ],
+    "usable_seconds": 8.1
+  },
+  {
+    "file": "footage/drive/c4b9new.mp4",
+    "drive_id": "1VB2PjC2hy2GLIvcobvFKpueYXPbDuQ2i",
+    "duration": 19.6,
+    "tags": [
+      "jet",
+      "tarmac",
+      "Global 7500",
+      "G700"
+    ],
+    "watermark": "Version recadrée sans logo ni titre déposée par l'utilisatrice (27/12). Basse définition (548x520).",
+    "segments": [
+      {
+        "from": 0.0,
+        "to": 9.0,
+        "tags": [
+          "jet",
+          "tarmac"
+        ],
+        "label": "Global 7500 sur le tarmac, ciel nuageux"
+      },
+      {
+        "from": 9.6,
+        "to": 19.0,
+        "tags": [
+          "jet",
+          "tarmac"
+        ],
+        "label": "G700 qui roule devant des arbres"
+      }
+    ],
+    "usable_seconds": 18.4
+  },
+  {
+    "file": "footage/drive/41ba451a4ea64a71b62f6f6be5a8ad24.mp4",
+    "drive_id": "1rO4gVO06PLW-2yAQkDWpur21Jre-SQ3K",
+    "duration": 8.5,
+    "tags": [
+      "logo"
+    ],
+    "watermark": "Titre « Birthday Party Private Jet » incrusté sur toute la durée : ne pas utiliser.",
+    "note": "Texte incrusté sur toute la durée : NE PAS UTILISER."
   }
 ]
