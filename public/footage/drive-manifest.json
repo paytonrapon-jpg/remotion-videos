@@ -706,5 +706,39 @@
     ],
     "watermark": "Titre « Birthday Party Private Jet » incrusté sur toute la durée : ne pas utiliser.",
     "note": "Texte incrusté sur toute la durée : NE PAS UTILISER."
+  },
+  {
+    "file": "footage/drive/jet-pluie-user.mp4",
+    "duration": 8.9,
+    "tags": [
+      "jet",
+      "tarmac",
+      "pluie",
+      "nuit",
+      "coucher de soleil"
+    ],
+    "watermark": "Envoyée par l'utilisatrice dans la conversation (pas dans le Drive) : aucun logo ni texte.",
+    "segments": [
+      {
+        "from": 0.0,
+        "to": 3.0,
+        "tags": [
+          "jet",
+          "porte"
+        ],
+        "label": "Jet sous la pluie, porte qui se ferme"
+      },
+      {
+        "from": 3.0,
+        "to": 8.8,
+        "tags": [
+          "jet",
+          "tarmac"
+        ],
+        "label": "Jet sur tarmac mouillé, reflets dorés, marquage 220"
+      }
+    ],
+    "usable_seconds": 8.8,
+    "note": "Le fichier n'est que dans cette session : le déposer dans le Drive pour la tâche automatique."
   }
 ]
