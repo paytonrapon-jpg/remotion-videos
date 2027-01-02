@@ -12,6 +12,7 @@ import {
 import { buildCaptions } from "../talking/buildCaptions";
 import { CaptionLine } from "../talking/Captions";
 import { fontFamily } from "../talking/theme";
+import { AgenceVoyageBadge } from "../brand/AgenceVoyageBadge";
 import words from "./sienna-nath-words.json";
 
 // Reel « Sienna » sans avatar (02/01/2027) : images du restaurant en plein écran,
@@ -158,6 +159,8 @@ export const SiennaNath: React.FC = () => {
           );
         })}
       </AbsoluteFill>
+
+      <AgenceVoyageBadge top={110} />
 
       <Audio src={staticFile("sienna/voix-nath.wav")} />
     </AbsoluteFill>

@@ -12,6 +12,7 @@ import {
 import { buildCaptions } from "../talking/buildCaptions";
 import { CaptionLine } from "../talking/Captions";
 import { fontFamily } from "../talking/theme";
+import { AgenceVoyageBadge } from "../brand/AgenceVoyageBadge";
 import words from "./lefkada-words.json";
 
 // Reel « Lefkada, l'île blanche » (02/01/2027), d'après un Reel italien en deux parties.
@@ -189,6 +190,8 @@ export const Lefkada: React.FC = () => {
           );
         })}
       </AbsoluteFill>
+
+      <AgenceVoyageBadge top={150} />
 
       <Audio src={staticFile("lefkada/voix.wav")} />
     </AbsoluteFill>
