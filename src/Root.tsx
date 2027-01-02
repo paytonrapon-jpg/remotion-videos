@@ -3,6 +3,7 @@ import { EmptyLeg, emptyLegDuration } from "./emptyleg/EmptyLeg";
 import { gvaMpl } from "./emptyleg/gva-mpl";
 import { HelloWorld } from "./HelloWorld";
 import { Sienna, siennaDuration } from "./sienna/Sienna";
+import { SiennaNath, siennaNathDuration } from "./sienna/SiennaNath";
 import { Lefkada, lefkadaDuration } from "./lefkada/Lefkada";
 import { demo } from "./talking/demo";
 import { rdv } from "./talking/rdv";
@@ -67,6 +68,14 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         durationInFrames={Math.round(lefkadaDuration * 30)}
+      />
+      <Composition
+        id="SiennaNath"
+        component={SiennaNath}
+        fps={30}
+        width={1080}
+        height={1920}
+        durationInFrames={Math.round(siennaNathDuration * 30)}
       />
     </>
   );
