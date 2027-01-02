@@ -3,6 +3,7 @@ import { EmptyLeg, emptyLegDuration } from "./emptyleg/EmptyLeg";
 import { gvaMpl } from "./emptyleg/gva-mpl";
 import { HelloWorld } from "./HelloWorld";
 import { Sienna, siennaDuration } from "./sienna/Sienna";
+import { Lefkada, lefkadaDuration } from "./lefkada/Lefkada";
 import { demo } from "./talking/demo";
 import { rdv } from "./talking/rdv";
 import { TalkingHead } from "./talking/TalkingHead";
@@ -58,6 +59,14 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         durationInFrames={Math.round(siennaDuration * 30)}
         defaultProps={{ avatarVideo: "sienna/katy-talking.mp4" as string | null }}
+      />
+      <Composition
+        id="Lefkada"
+        component={Lefkada}
+        fps={30}
+        width={1080}
+        height={1920}
+        durationInFrames={Math.round(lefkadaDuration * 30)}
       />
     </>
   );
