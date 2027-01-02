@@ -16,9 +16,9 @@ import words from "./lefkada-words.json";
 
 // Reel « Lefkada, l'île blanche » (02/01/2027), d'après un Reel italien en deux parties.
 // Les textes italiens incrustés sont floutés et remplacés par les textes français.
-// Voix off : public/lefkada/voix.wav.
+// Voix off : public/lefkada/voix.wav (voix HeyGen « Nathy », accélérée ×1,1).
 
-export const lefkadaDuration = 23.0;
+export const lefkadaDuration = 26.4;
 
 type Clip = { src: string; height: number; bands: [number, number][] };
 
@@ -42,17 +42,17 @@ const part2: Clip = {
 
 // Plans calés sur la voix française (start/end) ; srcStart/srcEnd dans la vidéo d'origine, en secondes.
 const shots: { clip: Clip; start: number; end: number; srcStart: number; srcEnd: number }[] = [
-  { clip: part1, start: 0, end: 1.5, srcStart: 0, srcEnd: 0.7 }, // « l'île blanche »
-  { clip: part1, start: 1.5, end: 3.2, srcStart: 0.75, srcEnd: 2.25 }, // l'escalier vers la plage
-  { clip: part1, start: 3.2, end: 5.1, srcStart: 2.3, srcEnd: 3.52 }, // coucher de soleil, « vacances d'été »
-  { clip: part1, start: 5.1, end: 7.3, srcStart: 3.58, srcEnd: 4.65 }, // la terrasse, « en réservant maintenant »
-  { clip: part1, start: 7.3, end: 10.5, srcStart: 4.72, srcEnd: 6.4 }, // la falaise, « 223 € »
-  { clip: part1, start: 10.5, end: 13.0, srcStart: 6.46, srcEnd: 8.6 }, // les rochers, « vols inclus »
-  { clip: part2, start: 13.0, end: 15.6, srcStart: 0, srcEnd: 2.1 }, // plages spectaculaires, mer cristalline
-  { clip: part2, start: 15.6, end: 17.2, srcStart: 2.15, srcEnd: 3.42 }, // nature à explorer
-  { clip: part2, start: 17.2, end: 19.2, srcStart: 3.47, srcEnd: 4.62 }, // « Lefkada, en Grèce »
-  { clip: part2, start: 19.2, end: 21.2, srcStart: 4.67, srcEnd: 6.34 }, // « Commente INFO »
-  { clip: part2, start: 21.2, end: lefkadaDuration, srcStart: 6.4, srcEnd: 7.7 },
+  { clip: part1, start: 0, end: 1.2, srcStart: 0, srcEnd: 0.7 }, // « l'île blanche »
+  { clip: part1, start: 1.2, end: 4.05, srcStart: 0.75, srcEnd: 2.25 }, // l'escalier vers la plage
+  { clip: part1, start: 4.05, end: 6.5, srcStart: 2.3, srcEnd: 3.52 }, // coucher de soleil, « vacances d'été »
+  { clip: part1, start: 6.5, end: 8.6, srcStart: 3.58, srcEnd: 4.65 }, // la terrasse, « en réservant maintenant »
+  { clip: part1, start: 8.6, end: 11.8, srcStart: 4.72, srcEnd: 6.4 }, // la falaise, « 223 € »
+  { clip: part1, start: 11.8, end: 14.5, srcStart: 6.46, srcEnd: 8.6 }, // les rochers, « vols inclus »
+  { clip: part2, start: 14.5, end: 17.25, srcStart: 0, srcEnd: 2.1 }, // plages spectaculaires, mer cristalline
+  { clip: part2, start: 17.25, end: 19.9, srcStart: 2.15, srcEnd: 3.42 }, // nature à explorer
+  { clip: part2, start: 19.9, end: 22.4, srcStart: 3.47, srcEnd: 4.62 }, // « Lefkada, en Grèce »
+  { clip: part2, start: 22.4, end: 24.9, srcStart: 4.67, srcEnd: 6.34 }, // « Commente INFO »
+  { clip: part2, start: 24.9, end: lefkadaDuration, srcStart: 6.4, srcEnd: 7.7 },
 ];
 
 // Position à l'écran (1080x1920) d'une ligne de la vidéo d'origine.
@@ -121,7 +121,7 @@ const Cta: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = spring({ frame, fps, config: { damping: 15 } });
-  const highlight = frame >= (19.2 - 14.0) * fps;
+  const highlight = frame >= (22.4 - 15.5) * fps;
   return (
     <AbsoluteFill style={{ top: toScreen(part2, 355), alignItems: "center" }}>
       <div
@@ -171,10 +171,10 @@ export const Lefkada: React.FC = () => {
         );
       })}
 
-      <Sequence durationInFrames={Math.round(13.0 * fps)} layout="none">
+      <Sequence durationInFrames={Math.round(14.5 * fps)} layout="none">
         <Title />
       </Sequence>
-      <Sequence from={Math.round(14.0 * fps)} layout="none">
+      <Sequence from={Math.round(15.5 * fps)} layout="none">
         <Cta />
       </Sequence>
 
