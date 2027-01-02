@@ -16,7 +16,7 @@ import { AgenceVoyageBadge } from "../brand/AgenceVoyageBadge";
 import words from "./lefkada-words.json";
 
 // Reel « Lefkada, l'île blanche » (02/01/2027), d'après un Reel italien en deux parties.
-// Les textes italiens incrustés sont floutés et remplacés par les textes français.
+// Les textes italiens incrustés ont été effacés image par image (LaMa), puis remplacés par les textes français.
 // Voix off : public/lefkada/voix.wav (voix HeyGen « Nathy », accélérée ×1,1).
 
 export const lefkadaDuration = 26.4;
@@ -27,18 +27,12 @@ type Clip = { src: string; height: number; bands: [number, number][] };
 const part1: Clip = {
   src: "lefkada/part1.mp4",
   height: 2550,
-  bands: [
-    [355, 520], // titre « UNA SETTIMANA SULL'ISOLA… 223€ incluso »
-    [755, 830], // sous-titres italiens
-  ],
+  bands: [], // textes italiens déjà effacés dans la vidéo (LaMa)
 };
 const part2: Clip = {
   src: "lefkada/part2.mp4",
   height: 2628,
-  bands: [
-    [345, 450], // « Commenta INFO per ricevere tutto nei DM »
-    [715, 790], // sous-titres italiens
-  ],
+  bands: [], // textes italiens déjà effacés dans la vidéo (LaMa)
 };
 
 // Plans calés sur la voix française (start/end) ; srcStart/srcEnd dans la vidéo d'origine, en secondes.
